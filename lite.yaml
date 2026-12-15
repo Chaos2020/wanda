@@ -2923,11 +2923,7 @@ proxy-groups:
   proxies:
   - residential-omaha
 - name: REUTERS
-  type: url-test
-  url: https://www.reuters.com/robots.txt
-  interval: 120
-  tolerance: 200
-  expected-status: '200'
+  type: select
   proxies:
   - residential-heqing
   - residential-omaha
@@ -3134,11 +3130,7 @@ proxy-groups:
   - '142.0.139.117@443@https@a8f855fb'
   - '14.225.71.128@443@https@16277c45'
 - name: FT
-  type: url-test
-  url: https://www.ft.com/robots.txt
-  interval: 120
-  tolerance: 200
-  expected-status: '200'
+  type: select
   proxies:
   - residential-heqing
   - residential-omaha
@@ -5338,7 +5330,7 @@ proxy-groups:
 - name: PG-Google
   type: fallback
   url: https://www.google.com/generate_204
-  interval: 416
+  interval: 547
   lazy: true
   proxies:
   - PG-Google-fast
@@ -5554,7 +5546,7 @@ proxy-groups:
 - name: PG-GitHub-b1
   type: url-test
   url: https://github.com/robots.txt
-  interval: 356
+  interval: 369
   tolerance: 200
   lazy: true
   proxies:
@@ -5661,7 +5653,7 @@ proxy-groups:
 - name: PG-GitHub
   type: fallback
   url: https://github.com/robots.txt
-  interval: 597
+  interval: 381
   lazy: true
   proxies:
   - PG-GitHub-fast
@@ -5778,7 +5770,7 @@ proxy-groups:
 - name: PG-YouTube
   type: fallback
   url: https://www.youtube.com/generate_204
-  interval: 565
+  interval: 489
   lazy: true
   proxies:
   - PG-YouTube-fast
@@ -5994,7 +5986,7 @@ proxy-groups:
 - name: PG-Twitter
   type: fallback
   url: https://x.com/robots.txt
-  interval: 485
+  interval: 418
   lazy: true
   proxies:
   - PG-Twitter-fast
@@ -6628,7 +6620,7 @@ proxy-groups:
   type: fallback
   url: https://opencode.ai/inference/v1/chat/completions
   expected-status: '400-599'
-  interval: 489
+  interval: 315
   lazy: true
   proxies:
   - PG-opencode-fast
