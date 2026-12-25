@@ -6545,11 +6545,6 @@ proxy-groups:
   - PG-fast
   - PG-default
 rule-providers:
-  anting:
-    type: file
-    behavior: classical
-    path: './ruleset/anting.yaml'
-    interval: 86400
   reject:
     type: http
     behavior: domain
@@ -6726,7 +6721,13 @@ rules:
 - 'DOMAIN-SUFFIX,sina.com.cn,PG-Sage'
 - 'DOMAIN-SUFFIX,linkedin.com,PG-default'
 - 'DOMAIN-SUFFIX,subconverters.com,PG-Sage'
-- 'RULE-SET,anting,DIRECT'
+- 'DOMAIN-SUFFIX,sina.com.cn,DIRECT'
+- 'DOMAIN-SUFFIX,sina.com,DIRECT'
+- 'DOMAIN-SUFFIX,taobao.com,DIRECT'
+- 'DOMAIN-SUFFIX,ccb.com,DIRECT'
+- 'DOMAIN-SUFFIX,szse.cn,DIRECT'
+- 'DOMAIN-SUFFIX,10jqka.com.cn,DIRECT'
+- 'DOMAIN-SUFFIX,eastmoney.com,DIRECT'
 - 'RULE-SET,private,DIRECT'
 - 'RULE-SET,reject,REJECT'
 - 'RULE-SET,direct,DIRECT'
